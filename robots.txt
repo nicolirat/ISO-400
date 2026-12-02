@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iso400estudio.com/sitemap.xml
